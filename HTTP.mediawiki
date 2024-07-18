@@ -1,0 +1,125 @@
+{{Title|스위프트 기본}}
+__TOC__
+* 스위프트의 아주 low 한 부분에 대한 학습이다. 프레임워크에 대한 지식은 [[Project:Swift학습]] 에서 더 비중 있게 다룬다.
+* '''Objective-C'''와 '''호환'''은 [[Project:LanguageMix|LanguageMix]]를 참고하자.
+
+== Objective-C와 호환 ==
+* '''Objective-C'''와 '''호환'''은 [[Project:LanguageMix|LanguageMix]]를 참고하자.
+
+== 속성 ([https://docs.swift.org/swift-book/documentation/the-swift-programming-language/attributes Attributes]) ==
+* <big>'''Declaration Attributes'''</big>
+{{2단컬럼}}
+* <samp>[[Api:Swift/Attribute @available|@available]]</samp>
+* <samp>[[Api:Swift/Attribute @discardableResult|@discardableResult]]</samp>
+* <samp>[[Api:Swift/Attribute @dynamicCallable|@dynamicCallable]]</samp>
+* <samp>[[Api:Swift/Attribute @dynamicMemberLookup|@dynamicMemberLookup]]</samp>
+* <samp>[[Api:Swift/Attribute @frozen|@frozen]]</samp>
+* GKInspectable
+* <samp>[[Api:Swift/Attribute @inlinable|@inlinable]]</samp>
+* <samp>[[Api:Swift/Attribute @MainActor|@MainActor]]</samp>
+* <samp>[[Api:Swift/Attribute @main|@main]]</samp>
+* <samp>[[Api:Swift/Attribute @nonobjc|@nonobjc]]</samp>
+* NSApplicationMain
+* <samp>[[Api:Swift/Attribute @NSCopying|@NSCopying]]</samp>
+* NSManaged
+* <samp>[[Api:Swift/Attribute @objc|@objc]]</samp>
+* <samp>[[Api:Swift/Attribute @objcMembers|@objcMembers]]</samp>
+* <samp>[[Api:Swift/Attribute @propertyWrapper|@propertyWrapper]]</samp>
+** <samp>[https://developer.apple.com/documentation/combine/published @propertyWrapper struct Published<Value>]</samp>
+* resultBuilder
+* requires_stored_property_inits
+* testable
+* <samp>[[Api:Swift/Attribute @UIApplicationMain|@UIApplicationMain]]</samp>
+* unchecked
+** <samp>[[Api:Swift/Attribute @unchecked Sendable|@unchecked Sendable]]</samp>
+* usableFromInline
+* warn_unqualified_access
+* <samp>[[Api:Swift/Attribute @IBOutlet, @IBAction, @IBSegueAction, @IBDesignable, @IBInspectable, TARGET_INTERFACE_BUILDER|@IBOutlet, @IBAction, @IBSegueAction, @IBDesignable, @IBInspectable, TARGET_INTERFACE_BUILDER]]</samp>
+{{2단컬럼/끝}}
+-----
+* <big>'''Type Attributes'''</big>
+{{2단컬럼}}
+* <samp>[[Api:Swift/Attribute @autoclosure|@autoclosure]]</samp>
+* <samp>[[Api:Swift/Attribute @convention|@convention]]</samp>
+* <samp>[[Api:Swift/Attribute @escaping|@escaping]]</samp>
+* Sendable
+{{2단컬럼/끝}}
+-----
+* <big>'''Switch Case Attributes'''</big>
+{{2단컬럼}}
+* <samp>[[Api:Swift/Attribute @unknown|@unknown]]</samp>
+{{2단컬럼/끝}}
+: ※ Swift 어트리뷰트를 사이드바에 불러오려면 다음을 넣는다: [[틀:Side/SwiftAttribute|<nowiki>{{Side/SwiftAttribute}}</nowiki>]]
+-----
+
+== 지시어 (Directive) ==
+{{2단컬럼}}
+* <samp>[[Api:Swift/Directive 井available|#available]]</samp>
+* <samp>[[Api:Swift/Directive 井selector|#selector]]</samp>
+{{2단컬럼/끝}}
+: ※ Swift 지시어를 사이드바에 불러오려면 다음을 넣는다: [[틀:Side/SwiftDirective |<nowiki>{{Side/SwiftDirective}}</nowiki>]]
+
+== Compiler Control Statements ==
+* [[Project:Swift/조건부 컴파일]] ~ PREPROCESSOR STATEMENT(전처리문)
+* <code>'''#if'''</code> 문에 관한 설명이다.
+
+== '''Language Guide''' ==
+* The Basics
+** [[/print, dump, fatalError, assert, precondition/]]
+** [[/키패스/]] ~ 키 경로
+** [[/typealias/]] ~ <samp>typedef</samp> 와 동일
+** [[Project:LanguageMix/Using Imported C Macros in Swift|매크로]]
+** [[/Tuple 튜플/]]
+
+* Basic Operators
+** [[/연산자 및 연산자 재정의/]]
+
+* Advanced Operators
+** [[/비트연산자/]]
+** [[/오버플로우 연산자/]]
+
+* Strings and Characters
+* Collection Types
+* Control Flow
+** [[/While Loops/]]
+** [[/if 문, if else문, guard else문/]]
+** [[/Switch/]]
+
+* Functions
+** [[/Functions 기본/]] ~ 함수
+
+* Closures
+* Enumerations
+** [[/for - in / forEach/]] ~ 빠른열거
+
+* Structures and Classes
+** [[/클래스/]]
+
+* Properties
+* Methods
+* Subscripts
+* Inheritance
+* Initialization
+* Deinitialization
+* Optional
+
+* Error Handling
+** [[/defer 문/]]
+
+* [[/Type Casting/]] ~ 캐스팅
+
+* [[/Nested Types/]] ~ 중첩
+* Extensions
+** [[/Extensions 기본/]]
+
+* Protocols
+* Generics
+* Opaque Types
+* Automatic Reference Counting
+* Memory Safety
+* [[/Access Control/]]
+** 접근제어 : <samp>open, public, internal, fileprivate, private</samp>
+
+== Note ==
+* [https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/ The Swift Programming Language]
+** [https://bbiguduk.gitbook.io/swift/ The Swift Programming Language 한글사이트]
