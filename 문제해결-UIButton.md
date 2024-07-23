@@ -26,3 +26,10 @@ button.titleLabel.minimumScaleFactor = 0.5;
 [button setTitleColor:[UIColor lightGrayColor] forState:UIControlStateSelected|UIControlStateDisabled];
 [button setTitleColor:[UIColor lightGrayColor] forState:UIControlStateDisabled];
 ```
+
+# Alignment
+- XIB에서 관찰할 수 있다. **Control** 섹션
+
+```objective-c
+button.contentHorizontalAlignment = UIControlContentHorizontalAlignmentLeading; // UIControl에 존재함
+```
