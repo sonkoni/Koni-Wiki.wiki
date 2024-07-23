@@ -33,3 +33,20 @@ button.titleLabel.minimumScaleFactor = 0.5;
 ```objective-c
 button.contentHorizontalAlignment = UIControlContentHorizontalAlignmentLeading; // UIControl에 존재함
 ```
+
+# 이미지 하이라이트 막기
+- 타입 커스텀인 듯.
+- 대신 스타일(xib)이 default여야한다. // 아니어도 되는 듯?
+
+```objective-c
+[button setImage:selectedImage forState:UIControlStateSelected];
+[button setImage:unSelectedImage forState:UIControlStateNormal];
+[button setImage:selectedImage forState:UIControlStateSelected | UIControlStateHighlighted];
+[button setImage:unSelectedImage forState:UIControlStateHighlighted];
+```
+
+- 모달이 뜰때에 하이라이트 막으려면
+
+```objective-c
+button.tintAdjustmentMode = UIViewTintAdjustmentModeNormal;
+```
