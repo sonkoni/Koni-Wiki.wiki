@@ -1,7 +1,7 @@
 
 # 마진 넣기
 ## iOS
-<p align="letft"><img src="./images/20240723a1.png" width="400"></p>
+<p align="letft"><img src="./images/20240723a1.png" width="600"></p>
 
 ```objective-c
 stackView.layoutMargins = UIEdgeInsetsMake(10.0, 10.0, 10.0, 10.0); // <- UIView 의 property이다.
