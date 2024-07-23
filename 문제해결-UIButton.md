@@ -52,4 +52,4 @@ button.tintAdjustmentMode = UIViewTintAdjustmentModeNormal;
 ```
 
 # Note
-[tintAdjustmentMode](http://192.241.200.240/index.php?title=Api:UIKit/UIView/tintAdjustmentMode)
+- [tintAdjustmentMode](http://192.241.200.240/index.php?title=Api:UIKit/UIView/tintAdjustmentMode)
