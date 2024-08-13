@@ -2,7 +2,8 @@
 * `isomorphic111@gmail.com`
     * 개인용으로 등록했다. 
     * 129,000원/1년, KG 이니시스, email 영수증 보관
-    * 2024년 8월 13일 재등록
-* [링크](https://documentation.swing2app.co.kr/knowledgebase/appstore/apple-developer) ~ Web
-* [링크](https://drive.google.com/file/d/131HZDFQZAACpCr2XDZSntHZCsQHjfKTY/view?usp=share_link) ~ Google Drive
-* [링크](https://drive.google.com/file/d/1dZ1OU1r_ImD33R86qU0YbrKUOFS9bl1n/view?usp=share_link) ~ Google Drive
+    * 2024년 8월 13일 개인으로 재등록
+* 등록방법 및 절차
+    * [링크](https://documentation.swing2app.co.kr/knowledgebase/appstore/apple-developer) ~ Web
+    * [링크](https://drive.google.com/file/d/131HZDFQZAACpCr2XDZSntHZCsQHjfKTY/view?usp=share_link) ~ Google Drive
+    * [링크](https://drive.google.com/file/d/1dZ1OU1r_ImD33R86qU0YbrKUOFS9bl1n/view?usp=share_link) ~ Google Drive
