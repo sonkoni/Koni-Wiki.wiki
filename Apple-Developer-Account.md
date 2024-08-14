@@ -29,3 +29,7 @@
     * [링크](https://ios-development.tistory.com/813)
     * [링크](https://inuplace.tistory.com/1402)
     * [링크](https://github.com/AbhiMakadia/CoreDataICloudSync/tree/main?tab=readme-ov-file)
+
+
+### Trouble Shooting
+* [Field 'recordName' is not marked queryable](https://stackoverflow.com/questions/69610184/field-recordname-is-not-marked-queryable-cloudkit-dashboard) ~ queryable 하게 만들어라
