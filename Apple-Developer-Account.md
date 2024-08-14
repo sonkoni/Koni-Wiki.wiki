@@ -18,5 +18,11 @@
 * [블로그 설명 링크](https://velog.io/@darak551/IOS-배포-배포단계)
 
 ## iCloud Sync 테스트
+* [애플](https://developer.apple.com/kr/icloud/cloudkit/)
 * [블로그 설명 링크](https://nsios.tistory.com/176)
 * [블로그 설명 링크](https://nsios.tistory.com/177)
+* 기타 블로그 설명
+    * [링크](https://velog.io/@maddie/iOS-CloudKit)
+    * [링크](https://ios-development.tistory.com/813)
+    * [링크](https://inuplace.tistory.com/1402)
+    * [링크](https://github.com/AbhiMakadia/CoreDataICloudSync/tree/main?tab=readme-ov-file)
