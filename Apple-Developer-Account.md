@@ -15,6 +15,7 @@
 
 
 ## iOS 배포하기
+* internal Error 발생 시, 재로그인
 * [블로그 설명 링크](https://velog.io/@darak551/IOS-배포-배포단계)
 
 ## iCloud Sync 테스트
