@@ -33,7 +33,7 @@
 ### 정리목록
 * Templer -> 아이클라우드+코어데이터_중요 -> iColud_Samples
     * CoreData iCloud - CloudTester (README 중요)
-    * CoreDataToDo_길호다듬_굿 -> CoreToDo_objc (쉬운 예)
+    * CoreDataToDo_길호다듬_굿 -> CoreToDo_objc (쉬운 예) - 스위프트 버전에는 버그가 있는 것으로 사료된다. 싱크가 잘안된다.
 
 
 ### Trouble Shooting
