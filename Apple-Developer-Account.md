@@ -10,3 +10,7 @@
 
 ## [기기 등록하기](https://developer.apple.com/kr/help/account/register-devices/devices-overview)
 * [블로그 설명 링크](https://velog.io/@darak551/IOS팀원-Device기기-등록)
+
+
+## iOS 배포하기
+* [블로그 설명 링크](https://velog.io/@darak551/IOS-배포-배포단계)
