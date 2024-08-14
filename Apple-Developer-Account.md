@@ -7,3 +7,5 @@
     * [링크](https://documentation.swing2app.co.kr/knowledgebase/appstore/apple-developer) ~ Web
     * [링크](https://drive.google.com/file/d/131HZDFQZAACpCr2XDZSntHZCsQHjfKTY/view?usp=share_link) ~ Google Drive
     * [링크](https://drive.google.com/file/d/1dZ1OU1r_ImD33R86qU0YbrKUOFS9bl1n/view?usp=share_link) ~ Google Drive
+
+## [기기 등록하기](https://developer.apple.com/kr/help/account/register-devices/devices-overview)
