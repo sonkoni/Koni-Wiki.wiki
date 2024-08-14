@@ -34,3 +34,4 @@
 ### Trouble Shooting
 * internal Error 발생 시, 재로그인
 * [Field 'recordName' is not marked queryable](https://stackoverflow.com/questions/69610184/field-recordname-is-not-marked-queryable-cloudkit-dashboard) ~ Indexes에서 `recordName`을 queryable 하게 만들어라
+* XCode에서 컴파일한 후 Stop하고 싱크 테스트하면된다.
