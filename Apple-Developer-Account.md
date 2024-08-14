@@ -19,6 +19,8 @@
 
 ## iCloud Sync 테스트
 * [애플](https://developer.apple.com/kr/icloud/cloudkit/)
+    1. [identifiers 등록](https://developer.apple.com/account/resources/identifiers/list) ~ 앱의 번들 ID를 등록하고 iCloudKit을 사용하겠다고 설정함
+    2. [iCloud 설정](https://icloud.developer.apple.com/dashboard/home/teams/YVU8F987KJ) ~ 싱크될 데이터의 설정
 * [블로그 설명 링크](https://nsios.tistory.com/176)
 * [블로그 설명 링크](https://nsios.tistory.com/177)
 * 기타 블로그 설명
