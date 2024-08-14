@@ -30,6 +30,11 @@
     * [링크](https://inuplace.tistory.com/1402)
     * [링크](https://github.com/AbhiMakadia/CoreDataICloudSync/tree/main?tab=readme-ov-file)
 
+### 정리목록
+* Templer -> 아이클라우드+코어데이터_중요 -> iColud_Samples
+    * CoreData iCloud - CloudTester (README 중요)
+    * CoreDataToDo_길호다듬_굿 -> CoreToDo_objc (쉬운 예)
+
 
 ### Trouble Shooting
 * internal Error 발생 시, 재로그인
