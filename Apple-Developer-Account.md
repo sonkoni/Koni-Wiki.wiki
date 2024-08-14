@@ -9,6 +9,7 @@
     * [링크](https://drive.google.com/file/d/1dZ1OU1r_ImD33R86qU0YbrKUOFS9bl1n/view?usp=share_link) ~ Google Drive
 
 ## [기기 등록하기](https://developer.apple.com/kr/help/account/register-devices/devices-overview)
+* [Certificates, Identifiers & Profiles](https://developer.apple.com/account/resources/devices/list)
 * [블로그 설명 링크](https://velog.io/@darak551/IOS팀원-Device기기-등록)
 * [링크](https://drive.google.com/file/d/1lJMJf2ig0pthb4CmX-I1JoZrWPQUumxh/view?usp=share_link) ~ Google Drive
 
