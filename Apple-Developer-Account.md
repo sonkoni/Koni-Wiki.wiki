@@ -16,6 +16,7 @@
 
 ## iOS 배포하기
 * [블로그 설명 링크](https://velog.io/@darak551/IOS-배포-배포단계)
+* [블로그 설명 링크](https://singularis7.tistory.com/122)
 
 ## iCloud Sync 테스트
 * [기본설명](https://drive.google.com/file/d/1regrYyXb2YeWVcxhBP6MVR9uZIGvDYKO/view?usp=share_link)
