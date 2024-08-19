@@ -14,14 +14,9 @@
 * [링크](https://drive.google.com/file/d/1lJMJf2ig0pthb4CmX-I1JoZrWPQUumxh/view?usp=share_link) ~ Google Drive
 
 
-## iOS 배포하기
-* [appstoreconnect](https://appstoreconnect.apple.com/login)
-* 기타 설명
-    * [블로그 설명 링크](https://velog.io/@minji0801/앱스토어에-앱-등록하는-방법을-모르겠다)
-    * [블로그 설명 링크](https://velog.io/@darak551/IOS-배포-배포단계)
-    * [블로그 설명 링크](https://ohwhatisthis.tistory.com/32)
-    * [블로그 설명 링크](https://singularis7.tistory.com/122)
-
+## App 배포하기
+- [[appstoreconnect|Apple-Developer-Account-App배포하기-appstoreconnect]]
+- [[XCode설정|Apple-Developer-Account-App배포하기-XCode설정]]
 
 ## iCloud Sync 테스트
 * [기본설명](https://drive.google.com/file/d/1regrYyXb2YeWVcxhBP6MVR9uZIGvDYKO/view?usp=share_link)
