@@ -1,4 +1,4 @@
-**[[주제별|Subject]]** | **[[문제해결|Issue]]** | **[[훑어보기|Glance]]** | **[[Xcode]]** | **[[Apple Developer Account|Apple-Developer-Account]]**
+**[[주제별|Subject]]** | **[[문제해결]]** | **[[훑어보기|Glance]]** | **[[Xcode]]** | **[[Apple Developer Account|Apple-Developer-Account]]**
 
 ## Apple API
 | App Frameworks         | ──────────             | ──────────             | ──────────             |
