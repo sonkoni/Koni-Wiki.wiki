@@ -9,6 +9,7 @@
     * [블로그 설명 링크](https://singularis7.tistory.com/122)
 
 # Trouble Shooting
+## `CFBundleExecutable` 문제
 * `CFBundleExecutable` 삭제
 * `CFBundlePackageType` `BNDL`(Strig)
 ```
