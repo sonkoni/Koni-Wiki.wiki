@@ -8,8 +8,6 @@
     * [블로그 설명 링크](https://ohwhatisthis.tistory.com/32)
     * [블로그 설명 링크](https://singularis7.tistory.com/122)
 
-* `https://sonkoni.github.io` ~ `https://USER_NAME.github.io`
-
 # Trouble Shooting
 ## `CFBundleExecutable` 문제
 * `CFBundleExecutable` 삭제
