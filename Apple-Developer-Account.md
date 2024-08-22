@@ -17,7 +17,7 @@
 ## App 배포하기
 - [[appstoreconnect|Apple-Developer-Account-App배포하기-appstoreconnect]]
     - [문제발생 시 어필하기](https://developer.apple.com/contact/topic/select)
-- [[XCode설정|Apple-Developer-Account-App배포하기-XCode설정]]
+- [[XCode설정 및 아카이브|Apple-Developer-Account-App배포하기-XCode설정]]
     - 버전
 
 ## iCloud Sync 테스트
