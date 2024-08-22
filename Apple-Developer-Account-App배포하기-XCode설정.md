@@ -5,3 +5,4 @@
 <p align="left"><img src="./images/20240819a1.jpg" width="300"></p>
 
 # Archive
+* [appstoreconnect](https://appstoreconnect.apple.com/login) 에 빌드버전을 올리기 위해서는 다음과 같이해야한다.
