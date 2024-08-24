@@ -31,8 +31,6 @@
  SpeechRecog    Privacy - Speech Recognition Usage Description          NSSpeechRecognitionUsageDescription
  TVProviderAcc  Privacy - TV Provider Usage Description                 NSVideoSubscriberAccountUsageDescription
  
-
-https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html#//apple_ref/doc/uid/TP40009254-102276
 ```
 
 | Key                           | Raw Key                    | Type   | Value                        | Raw Value       | 
