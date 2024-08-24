@@ -4,11 +4,53 @@
 * `TARGETS` -> `Build Settings` -> `Current Project Version` ~ 이건 자동으로 카운트 올리는 것을 설정하면 좋을듯
 <p align="left"><img src="./images/20240819a1.jpg" width="300"></p>
 
+<table>
+<thead>
+<tr>
+<th>Markdown</th>
+<th>Rendered HTML</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<pre><code>*Italic*
+</code></pre>
+</td>
+<td>
+<p><em>Italic</em></p>
+</td>
+</tr>
+<tr>
+<td>
+<pre><code>- Item 1
+- Item 2</code></pre>
+</td>
+<td>
+<ul>
+<li>Item 1</li>
+<li>Item 2</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<pre><code>```python
+.1 + .2
+```</code></pre>
+</td>
+<td>
+<pre><code class="language-python">.1 + .2
+</code></pre>
+</td>
+</tr>
+</tbody>
+</table>
+
 # 빌드 업로드하기
 * [appstoreconnect](https://appstoreconnect.apple.com/login) 에 빌드버전을 올리기 위해서는 다음과 같이해야한다.
 * 우선 **Xcode**에서 해당 프로젝트를 열고, **[Product → Archive]** 메뉴를 선택한다. 이때, 빌드 대상을 시뮬레이터로 선택하면 Archive 메뉴가 비활성화되기 때문에 **반드시 실기기를 빌드 대상으로** 둔다. 그럼 아래 창이 나타날 것이다. 버전과 빌드 번호를 확인하고 **Distribute App**을 클릭한다.
 <p align="left"><img src="./images/20240823a1.jpg" width="300"></p>
-
 
 ## Trouble Shooting
 ### `CFBundleExecutable` 문제
