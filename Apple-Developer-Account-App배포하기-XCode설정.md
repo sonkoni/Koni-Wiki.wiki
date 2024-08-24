@@ -7,8 +7,8 @@
 <table>
 <thead>
 <tr>
-<th>KEY</th>
-<th>Raw KEY</th>
+<th>Key</th>
+<th>Raw Key</th>
 </tr>
 </thead>
 <tbody>
