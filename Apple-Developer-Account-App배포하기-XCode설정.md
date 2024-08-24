@@ -8,7 +8,7 @@
 <thead>
 <tr>
 <th>KEY</th>
-<th>Rendered HTML</th>
+<th>Raw KEY</th>
 </tr>
 </thead>
 <tbody>
