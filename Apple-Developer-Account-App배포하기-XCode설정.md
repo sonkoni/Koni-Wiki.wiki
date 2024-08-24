@@ -1,5 +1,38 @@
 [[◀ Apple Developer Account|Apple-Developer-Account]]
 # plist 설정
+
+  InfoPlist.strings
+ --------------------
+ CFBundleDisplayName             : 앱이름(사용자와 시리, 파인더에 노출됨)
+ CFBundleName                    : 짧은앱이름(CFBundleDisplayName 이 없으면 호출되며 16캐릭터로 글자 제한)
+ CFBundleShortVersionString      : 릴리즈 버전
+ CFBundleVersion                 : 빌드 버전
+ NSHumanReadableCopyright        : 카피라이트(©2016, My Company. 식으로.)
+ 
+```
+ 사용 권한(plist 에 Key/String 등록)
+ Apple Music    Privacy - Media Library Usage Description               NSAppleMusicUsageDescription
+ Bluetooth      Privacy - Bluetooth Peripheral Usage Description        NSBluetoothPeripheralUsageDescription
+ Calendar       Privacy - Calendars Usage Description                   NSCalendarsUsageDescription
+ Camera         Privacy - Camera Usage Description                      NSCameraUsageDescription
+ Contacts       Privacy - Contacts Usage Description                    NSContactsUsageDescription
+ Health         Privacy - Health Share Usage Description                NSHealthShareUsageDescription
+                Privacy - Health Update Usage Description               NSHealthUpdateUsageDescription
+ Location       Privacy - Location Always Usage Description             NSLocationAlwaysUsageDescription
+                Privacy - Location When In Use Usage Description        NSLocationWhenInUseUsageDescription
+ Home           Privacy - HomeKit Usage Description                     NSHomeKitUsageDescription
+ Microphone     Privacy - Microphone Usage Description                  NSMicrophoneUsageDescription
+ Motion         Privacy - Motion Usage Description                      NSMotionUsageDescription
+ Photos         Privacy - Photo Library Usage Description               NSPhotoLibraryUsageDescription
+ Reminders      Privacy - Reminders Usage Description                   NSRemindersUsageDescription
+ Siri           Privacy - Siri Usage Description                        NSSiriUsageDescription
+ SpeechRecog    Privacy - Speech Recognition Usage Description          NSSpeechRecognitionUsageDescription
+ TVProviderAcc  Privacy - TV Provider Usage Description                 NSVideoSubscriberAccountUsageDescription
+ 
+
+https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html#//apple_ref/doc/uid/TP40009254-102276
+```
+
 | Key                           | Raw Key                    | Type   | Value                        | Raw Value       | 
 |-------------------------------|----------------------------|--------|------------------------------|-----------------|
 | Bundle name                   | CFBundleName               | String | $(PRODUCT_NAME)              | $(PRODUCT_NAME)
