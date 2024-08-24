@@ -19,7 +19,9 @@
     - [문제발생 시 어필하기](https://developer.apple.com/contact/topic/select)
 
 - [[XCode설정 및 아카이브|Apple-Developer-Account-App배포하기-XCode설정]]
+    - 아카이브
     - 버전: `TARGETS` -> `Build Settings` -> `Marketing Version`
+    - 앱이름, 짧은앱 이름, 릴리즈 버전, 빌드 버전, 카피라이트(©2016, My Company. 식으로.)
 
 ## iCloud Sync 테스트
 * [기본설명](https://drive.google.com/file/d/1regrYyXb2YeWVcxhBP6MVR9uZIGvDYKO/view?usp=share_link)
