@@ -34,12 +34,11 @@
 </tr>
 <tr>
 <td>
-<pre><code>```python
-.1 + .2
-```</code></pre>
+<pre><code>Bundle version string (short)
+</code></pre>
 </td>
 <td>
-<pre><code class="language-python">.1 + .2
+<pre><code>CFBundleShortVersionString
 </code></pre>
 </td>
 </tr>
