@@ -8,6 +8,7 @@
 |-------------------------------|----------------------------|--------|------------------------------|-----------------|
 | Bundle name                   | CFBundleName               | String | $(PRODUCT_NAME)              | $(PRODUCT_NAME)
 | Bundle identifier             | CFBundleldentifier         | String | $(PRODUCT_BUNDLE_IDENTIFIER) | $(PRODUCT_BUNDLE_IDENTIFIER)
+| Bundle version                | CFBundleVersion            | String | $(CURRENT_PROJECT_VERSION)   | $(CURRENT_PROJECT_VERSION)
 | Bundle version string (short) | CFBundleShortVersionString | String | $(MARKETING_VERSION)         | $(MARKETING_VERSION)
 
 # 빌드 업로드하기
