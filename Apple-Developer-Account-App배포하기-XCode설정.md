@@ -43,6 +43,7 @@ https://developer.apple.com/library/archive/documentation/General/Reference/Info
 | Bundle version string (short) | CFBundleShortVersionString | String | $(MARKETING_VERSION)         | $(MARKETING_VERSION)
 
 ## InfoPlist.strings 설정
+* 앱이름(사용자와 시리, 파인더에 노출됨)을 언어에 대응하여 설정하는 방법(ex: 미니타이머)
 * InfoPlist (Korean)
     * `"CFBundleDisplayName" = "미니타이머";`
 * InfoPlist (Hindi)
