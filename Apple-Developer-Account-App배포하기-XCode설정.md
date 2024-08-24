@@ -2,6 +2,9 @@
 # plist 설정
 * [Information Property List Key Reference - Localizing Property List Values](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html#//apple_ref/doc/uid/TP40009254-102276)
 
+
+<p align="left"><img src="./images/20240824a1.jpg" width="300"></p>
+
 ```
   InfoPlist.strings
  --------------------
