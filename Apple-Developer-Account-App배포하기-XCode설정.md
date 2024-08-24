@@ -1,6 +1,7 @@
 [[◀ Apple Developer Account|Apple-Developer-Account]]
 # plist 설정
 
+```
   InfoPlist.strings
  --------------------
  CFBundleDisplayName             : 앱이름(사용자와 시리, 파인더에 노출됨)
@@ -9,7 +10,7 @@
  CFBundleVersion                 : 빌드 버전
  NSHumanReadableCopyright        : 카피라이트(©2016, My Company. 식으로.)
  
-```
+
  사용 권한(plist 에 Key/String 등록)
  Apple Music    Privacy - Media Library Usage Description               NSAppleMusicUsageDescription
  Bluetooth      Privacy - Bluetooth Peripheral Usage Description        NSBluetoothPeripheralUsageDescription
