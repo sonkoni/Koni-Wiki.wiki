@@ -18,7 +18,8 @@
 </code></pre>
 </td>
 <td>
-<p><em>Italic</em></p>
+<pre><code>CFBundleName
+</code></pre>
 </td>
 </tr>
 <tr>
