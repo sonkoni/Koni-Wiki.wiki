@@ -1,17 +1,24 @@
 [[◀ Apple Developer Account|Apple-Developer-Account]]
-# Version 설정
-* 릴리즈버전(`CFBundleShortVersionString`) - **앱스토어에 표시되는 버전**
-    * `TARGETS` -> `Build Settings` -> `Marketing Version`
-* 빌드버전(`CFBundleVersion`)
-    * `TARGETS` -> `Build Settings` -> `Current Project Version` ~ 이건 자동으로 카운트 올리는 것을 설정하면 좋을듯.
-<p align="left"><img src="./images/20240819a1.jpg" width="300"></p>
-
+# plist 설정
 | Key                           | Raw Key                    | Type   | Value                        | Raw Value       | 
 |-------------------------------|----------------------------|--------|------------------------------|-----------------|
 | Bundle name                   | CFBundleName               | String | $(PRODUCT_NAME)              | $(PRODUCT_NAME)
 | Bundle identifier             | CFBundleldentifier         | String | $(PRODUCT_BUNDLE_IDENTIFIER) | $(PRODUCT_BUNDLE_IDENTIFIER)
 | Bundle version                | CFBundleVersion            | String | $(CURRENT_PROJECT_VERSION)   | $(CURRENT_PROJECT_VERSION)
 | Bundle version string (short) | CFBundleShortVersionString | String | $(MARKETING_VERSION)         | $(MARKETING_VERSION)
+
+## InfoPlist.strings 설정
+* InfoPlist (Korean)
+    * `"CFBundleDisplayName" = "미니타이머";`
+* InfoPlist (Hindi)
+    * `"CFBundleDisplayName" = "मिनीटाइमर";`
+
+## Version 설정
+* 릴리즈버전(`CFBundleShortVersionString`) - **앱스토어에 표시되는 버전**
+    * `TARGETS` -> `Build Settings` -> `Marketing Version`
+* 빌드버전(`CFBundleVersion`)
+    * `TARGETS` -> `Build Settings` -> `Current Project Version` ~ 이건 자동으로 카운트 올리는 것을 설정하면 좋을듯.
+<p align="left"><img src="./images/20240819a1.jpg" width="300"></p>
 
 # 빌드 업로드하기
 * [appstoreconnect](https://appstoreconnect.apple.com/login) 에 빌드버전을 올리기 위해서는 다음과 같이해야한다.
