@@ -14,7 +14,7 @@
 <tbody>
 <tr>
 <td>
-<pre><code>*Italic*
+<pre><code>Bundle name
 </code></pre>
 </td>
 <td>
