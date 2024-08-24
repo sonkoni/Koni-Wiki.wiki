@@ -1,8 +1,8 @@
 [[◀ Apple Developer Account|Apple-Developer-Account]]
 # Version 설정
-* 릴리즈버전(`CFBundleShortVersionString`)
-    * `TARGETS` -> `Build Settings` -> `Marketing Version` : **앱스토어에 표시되는 버전**이다.
-* 빌드버전(`CFBundleVersion `)
+* 릴리즈버전(`CFBundleShortVersionString`) - **앱스토어에 표시되는 버전**
+    * `TARGETS` -> `Build Settings` -> `Marketing Version`
+* 빌드버전(`CFBundleVersion`)
     * `TARGETS` -> `Build Settings` -> `Current Project Version` ~ 이건 자동으로 카운트 올리는 것을 설정하면 좋을듯.
 <p align="left"><img src="./images/20240819a1.jpg" width="300"></p>
 
