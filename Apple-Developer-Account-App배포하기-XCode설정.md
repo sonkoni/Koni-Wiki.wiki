@@ -24,14 +24,12 @@
 </tr>
 <tr>
 <td>
-<pre><code>- Item 1
-- Item 2</code></pre>
+<pre><code>Bundle identifier
+</code></pre>
 </td>
 <td>
-<ul>
-<li>Item 1</li>
-<li>Item 2</li>
-</ul>
+<pre><code>CFBundleldentifier
+</code></pre>
 </td>
 </tr>
 <tr>
