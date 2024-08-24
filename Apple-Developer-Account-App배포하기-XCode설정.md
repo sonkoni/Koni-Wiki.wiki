@@ -1,5 +1,6 @@
 [[◀ Apple Developer Account|Apple-Developer-Account]]
 # plist 설정
+* [Information Property List Key Reference - Localizing Property List Values](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html#//apple_ref/doc/uid/TP40009254-102276)
 
 ```
   InfoPlist.strings
