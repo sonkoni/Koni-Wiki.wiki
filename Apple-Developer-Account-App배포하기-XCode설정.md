@@ -7,7 +7,7 @@
 <table>
 <thead>
 <tr>
-<th>Markdown</th>
+<th>KEY</th>
 <th>Rendered HTML</th>
 </tr>
 </thead>
