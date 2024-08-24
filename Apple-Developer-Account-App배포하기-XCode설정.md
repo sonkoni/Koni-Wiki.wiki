@@ -7,8 +7,8 @@
  --------------------
  CFBundleDisplayName             : 앱이름(사용자와 시리, 파인더에 노출됨)
  CFBundleName                    : 짧은앱이름(CFBundleDisplayName 이 없으면 호출되며 16캐릭터로 글자 제한)
- CFBundleShortVersionString      : 릴리즈 버전
- CFBundleVersion                 : 빌드 버전
+ CFBundleShortVersionString      : 릴리즈 버전. 앱스토어 배포시 보여질 버전
+ CFBundleVersion                 : 빌드 버전. 프로그램을 만들고 실행해보면서 체크하는 버전
  NSHumanReadableCopyright        : 카피라이트(©2016, My Company. 식으로.)
  
 
